@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = [
     "fastapi>=0.111,<1",
     "joblib>=1.4,<2",
-    "pandas>=2.2,<3",
+    "pandas>=2.2,<4",
     "prometheus-client>=0.20,<1",
     # The checked-in local model artifact was serialized with this version.
     # Keep inference on the same version to avoid unsupported pickle changes.
